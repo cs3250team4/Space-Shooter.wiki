@@ -10,3 +10,5 @@ https://www.tutorialspoint.com/csharp/index.htm
 Unity Scripting API Documentation -
 https://docs.unity3d.com/ScriptReference/
 
+Camera orbit scripting:
+https://www.youtube.com/watch?v=En7iugIoG_A
