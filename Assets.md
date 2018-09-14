@@ -1,10 +1,7 @@
 Graphics:
-Dynamic Space Background Lite
-https://dinvstudio.itch.io/dynamic-space-background-lite-free
-Blue Glowing Starfield
-https://www.publicdomainpictures.net/en/view-image.php?image=38682&picture=blue-glowing-starfield
-Starry Night
-https://www.publicdomainpictures.net/en/view-image.php?image=9767&picture=starry-night
+[Dynamic Space Background Lite](https://dinvstudio.itch.io/dynamic-space-background-lite-free)
+[Blue Glowing Starfield](https://www.publicdomainpictures.net/en/view-image.php?image=38682&picture=blue-glowing-starfield)
+[Starry Night](https://www.publicdomainpictures.net/en/view-image.php?image=9767&picture=starry-night)
 
 Audio:
 [63 Digital sound effects (lasers, phasers, space etc.)](https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc)
