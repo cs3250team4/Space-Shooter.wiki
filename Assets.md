@@ -3,6 +3,7 @@ Graphics:
 * [Blue Glowing Starfield](https://www.publicdomainpictures.net/en/view-image.php?image=38682&picture=blue-glowing-starfield)
 * [Starry Night](https://www.publicdomainpictures.net/en/view-image.php?image=9767&picture=starry-night)
 * [StarGods - 3D Models Of Spaceships](https://assetstore.unity.com/packages/3d/vehicles/space/stargods-3d-models-of-spaceships-90741)
+* [UAV Trident](https://assetstore.unity.com/packages/3d/vehicles/space/uav-trident-46128)
 
 Audio:
 * [63 Digital sound effects (lasers, phasers, space etc.)](https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc)
