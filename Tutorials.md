@@ -15,3 +15,5 @@ orbit scripting:
 https://www.youtube.com/watch?v=En7iugIoG_A
 
 https://www.youtube.com/watch?v=3HdPXxHjQoI
+
+https://unity3d.com/learn/tutorials/topics/2d-game-creation/2d-scrolling-backgrounds
