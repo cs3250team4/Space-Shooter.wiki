@@ -10,6 +10,9 @@ https://www.tutorialspoint.com/csharp/index.htm
 Unity Scripting API Documentation -
 https://docs.unity3d.com/ScriptReference/
 
+Unity3D - UI Model Display / Character Select UI
+https://youtu.be/ma-qIQ4p3Jg
+
 orbit scripting:
 
 https://www.youtube.com/watch?v=En7iugIoG_A
