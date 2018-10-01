@@ -13,6 +13,9 @@ https://docs.unity3d.com/ScriptReference/
 Unity3D - UI Model Display / Character Select UI
 https://youtu.be/ma-qIQ4p3Jg
 
+Persistence - Saving and Loading Data
+https://unity3d.com/learn/tutorials/topics/scripting/persistence-saving-and-loading-data
+
 orbit scripting:
 
 https://www.youtube.com/watch?v=En7iugIoG_A
